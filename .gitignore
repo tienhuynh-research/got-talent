@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+checkpoints/
+memory_item/
+reconstruction_result/
+results/*.csv
+results/*.png
+results/*.json
+*.pth
+*.pt
+!results/.gitkeep
+!external/TFCdetector/

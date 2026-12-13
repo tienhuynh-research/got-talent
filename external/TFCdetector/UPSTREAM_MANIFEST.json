@@ -1,0 +1,127 @@
+{
+  "repo_url": "https://github.com/FanJY3/TFCdetector",
+  "commit_sha": "7065298462840fda03270b83a71887e464499f84",
+  "file_count": 30,
+  "files": {
+    ".gitignore": {
+      "sha256": "6fd71ccf0550299202692bd67d90003c517349e553cae201251d6682e46b6fd4",
+      "size_bytes": 4846
+    },
+    "a.py": {
+      "sha256": "67620585511231a468aacedfb83870ad66156ce3b2a0d0aaa78ed028ab1df0c1",
+      "size_bytes": 2850
+    },
+    "data/for_exmple.png": {
+      "sha256": "9b15a185e94cb7ba762b27419cca736d9f2d5f4b0c0ae69445d5ef1ddb2c575c",
+      "size_bytes": 59471
+    },
+    "data/for_exmple_fix.png": {
+      "sha256": "882ebe794d93a4a924689ddec016cfd98510cd6801ff84e5ccaad40880a9a899",
+      "size_bytes": 58388
+    },
+    "data/labels_mix.csv": {
+      "sha256": "7f58894a97db66888993db1919a06d3827d370d1c2889a7914d000db16f1b89c",
+      "size_bytes": 1088899
+    },
+    "data/MSL/MSL_test_label.npy": {
+      "sha256": "23e120c30a645000f093ff5311de177601b8220ba3ca4281c6376883444f7b97",
+      "size_bytes": 73857
+    },
+    "data/MSL/MSL_train.npy": {
+      "sha256": "d767ecfc8ea344f7a6e78f815a84dc7923f600df1beb14359f3e73202148b058",
+      "size_bytes": 25659608
+    },
+    "data/PSM/test_label.csv": {
+      "sha256": "1aace0fcf65ac9d4486e8859ae090f737f6a9173e48af17c24f250847697f6ea",
+      "size_bytes": 1054115
+    },
+    "data/SMAP/SMAP_test_label.npy": {
+      "sha256": "55f94fcccc3ae35216cfd6ac5e0e2016ad9d08d5ff0aca9f09916c6501380e0f",
+      "size_bytes": 427745
+    },
+    "data/SMD/SMD_test_label.npy": {
+      "sha256": "400a29e062ca8c8f8d7e4801c68c35801f3a2180d5d70fe118d6525a33dd3ed2",
+      "size_bytes": 2833808
+    },
+    "data/SMD/SMD_test_label.pkl": {
+      "sha256": "5ae84fe92808cdac5e15752edd0a1c402c93bebc643f164cc0fe3c9787a42e52",
+      "size_bytes": 2833841
+    },
+    "data/train_test_mix.csv": {
+      "sha256": "f2380a7933d4cc7acdce79d9921b6be6defbde7d0118dd635bc06bd5f2de363c",
+      "size_bytes": 8327209
+    },
+    "data/train_test_mix.png": {
+      "sha256": "94d77a5a74990343a282d55b846205f1ed351bfd98e0c5025f8c3b9c296769ea",
+      "size_bytes": 52754
+    },
+    "main.py": {
+      "sha256": "fd680d3c1094267be9074b1d22c3a04f85f8df4e30d2d70ca046468ab0986aa3",
+      "size_bytes": 2748
+    },
+    "model/attn_layer.py": {
+      "sha256": "d6cb32db8653ea713da83d8425f770f178a2d1642c725ac8572ce5d5f02a1948",
+      "size_bytes": 6304
+    },
+    "model/embedding.py": {
+      "sha256": "78ee3f8a78983a6cfa6cfa46a72c5394b066781057fb47388465c3878b3e4849",
+      "size_bytes": 1937
+    },
+    "model/loss_functions.py": {
+      "sha256": "503969f2e6d341c274c8e6ef1fbd598165b2f3fddb26de6b07142a27dd03749a",
+      "size_bytes": 5012
+    },
+    "model/ours_memory_module.py": {
+      "sha256": "ca23cec2417ca07c0a7663e6882718e7fd0a77b9d047bab9b05eb58f38d6e380",
+      "size_bytes": 5643
+    },
+    "model/Transformer.py": {
+      "sha256": "4aa348c0b22bceaa350296ce9214ac85ada199bef25d63c9f06bf2094757538f",
+      "size_bytes": 14233
+    },
+    "README.md": {
+      "sha256": "634ce9447957e1770bfc07653c1496ab7e18fbabd35605779366819089c43ac9",
+      "size_bytes": 5387
+    },
+    "requirements.txt": {
+      "sha256": "525ab633f9047833aa94d68d99dbac71051a89e0d8dfc711e8c05ebbe4d7f414",
+      "size_bytes": 239
+    },
+    "solver.py": {
+      "sha256": "9509ea2193e20840ec21dd02e18f3f55e5f90c886fc1a493d7c2dd12fa6371ce",
+      "size_bytes": 22689
+    },
+    "test.sh": {
+      "sha256": "0cab3e2bc76447e7371b0493411227419132fdcc5972e555dcd0c48798d922b7",
+      "size_bytes": 3599
+    },
+    "utils/affiliation_metrics.py": {
+      "sha256": "15ffb477bd6b34ed6273d5774447548d6cb72b14289a0691e183a46e5a52b351",
+      "size_bytes": 5294
+    },
+    "utils/AUC.py": {
+      "sha256": "dbee87d348bdfa8c6be611a1db5dae23a7ba9bc5076dc47899d296710efc7546",
+      "size_bytes": 4849
+    },
+    "utils/customizable_f1_score.py": {
+      "sha256": "d91ee94a57302cd7a114cde7800cfa87025bcca044b69c8c40afa51bebe1dcc6",
+      "size_bytes": 3120
+    },
+    "utils/distance.py": {
+      "sha256": "9bf16d901c97f89030f5d5e278c666f848c23c530fe143ce82dad8c5cf2d24cf",
+      "size_bytes": 30172
+    },
+    "utils/evaluate_utils.py": {
+      "sha256": "5322155a1e88e5d5aa71d8d0630f7f7b5bb98a8fb8da50422d55284ebbece576",
+      "size_bytes": 1959
+    },
+    "utils/feature.py": {
+      "sha256": "a2878b8e0e1ec063a00a57d37c22607ee4f666e69733433f23ad335114195c21",
+      "size_bytes": 12855
+    },
+    "utils/utils.py": {
+      "sha256": "2eda69afe5c4c956ad8cf7c67fe8747380e5e45d381efcce9004bb6fb3a0a921",
+      "size_bytes": 896
+    }
+  }
+}

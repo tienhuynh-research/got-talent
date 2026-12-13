@@ -1,0 +1,55 @@
+profiles:
+  baseline:
+    description: "Faithful device-agnostic upstream TFCdetector baseline (quadratic attention + channel-loop TFAB)"
+    model_type: "upstream_baseline"
+    attn_mode: "softmax"
+    use_batched_tfab: false
+    use_taco_memory: false
+    use_early_exit: false
+    use_amp: false
+    use_torch_compile: false
+    max_chunk_size: 256
+    n_memory: 10
+    n_compressed_memory: 10
+
+  balanced:
+    description: "Batched TFAB + TabFlex linear attention + TACO memory compression + safe calibrated early-exit"
+    model_type: "tfc_accelerated"
+    attn_mode: "linear"
+    use_batched_tfab: true
+    use_taco_memory: true
+    use_early_exit: true
+    max_f1_drop: 0.005
+    use_amp: true
+    use_torch_compile: false
+    max_chunk_size: 64
+    n_memory: 10
+    n_compressed_memory: 6
+
+  ultra_fast:
+    description: "Aggressive latency profile with tighter TACO memory budget, micro-batch AMP, and optional torch.compile"
+    model_type: "tfc_accelerated"
+    attn_mode: "linear"
+    use_batched_tfab: true
+    use_taco_memory: true
+    use_early_exit: true
+    max_f1_drop: 0.005
+    use_amp: true
+    use_torch_compile: true
+    max_chunk_size: 64
+    n_memory: 10
+    n_compressed_memory: 4
+
+  tabular_tfm:
+    description: "Zero-training Tabular Foundation Model & ICL baselines on window_to_tabular features"
+    model_type: "tabular_tfm"
+    methods:
+      - "tabflex"
+      - "taco"
+      - "localpfn"
+      - "tabicl"
+      - "tabm"
+      - "fast_tree"
+    batch_size: 128
+    use_distpfn_prior_correction: true
+    use_selective_calibration_gate: true
